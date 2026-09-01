@@ -1,0 +1,22 @@
+# Base URL of the auction-house backend API. Preferred source is .env (API_URL).
+ah-api-url: http://localhost:8080
+
+auth:
+  # Website support link shown in auth prompt. Override via .env WEBSITE_URL.
+  website-link: https://revokers.com/support
+  # If true, players must authenticate before /shop, /balance, /ah work. Lazy: only on command.
+  enabled: true
+  # Session timeout in minutes (0 = until logout/quit)
+  session-timeout-minutes: 60
+  # GUI login: if true, auth prompt opens a GUI (instead of only chat /login)
+  gui-enabled: true
+  # GUI title
+  gui-title: "§0✦ Bazzar §8» §7Authentication"
+
+protector:
+  # Origins blocked from entering /shop and /ah (first check in plugin, double-check in backend).
+  # Valid: SURVIVAL, CREATIVE, COMMAND, UNKNOWN. Default: CREATIVE,COMMAND (SURVIVAL is implicit no-tag).
+  blocked-origins: ["CREATIVE", "COMMAND"]
+  # If true, untagged items where we cannot infer origin are treated as UNKNOWN and blocked.
+  # Keep false to allow legacy items (no PDC tag) to trade as SURVIVAL.
+  block-unknown-implicit: false

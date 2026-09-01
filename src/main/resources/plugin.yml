@@ -1,0 +1,26 @@
+name: bazzar
+description: $description
+version: '${version}'
+
+main: com.revokers.bazzar.Bazzar
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ Am1r ]
+website: revokers.com
+
+commands:
+  shop:
+    description: Open the shop
+    usage: /shop
+  balance:
+    description: Check your balance
+    usage: /balance
+  ah:
+    description: Open the auction house
+    usage: /ah [sell <price>]
+    aliases: [ auction, auctionhouse ]
+  bazzar:
+    description: Bazzar main command (auth)
+    usage: /bazzar <login|register|logout>
+    aliases: [bazzar-auth]
